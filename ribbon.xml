@@ -1,0 +1,14 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="OnAddinLoad">
+  <ribbon startFromScratch="false"><tabs>
+    <tab id="thaiFlowTab" label="ThaiFlow">
+      <group id="tfSelection" label="ย่อหน้าปัจจุบันหรือที่เลือก">
+        <button id="tfApply" label="กระจายอักษรไทย" onAction="OnAction" screentip="เฉลี่ยระยะในบรรทัด เว้นบรรทัดสุดท้ายตามธรรมชาติ"/>
+        <button id="tfCheck" label="ตรวจย่อหน้า" onAction="OnAction" screentip="ตรวจการจัดแนวและช่องว่างซ้ำโดยไม่แก้ไข"/>
+        <button id="tfLeft" label="ชิดซ้าย" onAction="OnAction"/>
+      </group>
+      <group id="tfDoc" label="เนื้อหาทั้งเอกสาร">
+        <button id="tfReport" label="ตรวจและจัดทั้งเอกสาร…" onAction="OnAction"/>
+      </group>
+    </tab>
+  </tabs></ribbon>
+</customUI>
